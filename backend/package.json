@@ -1,0 +1,33 @@
+{
+  "name": "edge-event-engine-backend",
+  "version": "1.0.0",
+  "description": "Event-driven backend for smart facilities IoT processing",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "simulate": "node src/simulator/generateEvents.js"
+  },
+  "keywords": [
+    "IoT",
+    "event-processing",
+    "real-time",
+    "edge-computing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.6.0",
+    "redis": "^4.6.11",
+    "bullmq": "^4.11.4",
+    "socket.io": "^4.7.2",
+    "axios": "^1.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
